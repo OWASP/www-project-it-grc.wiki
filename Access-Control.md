@@ -1,19 +1,24 @@
 GRCbit is RBAC (role-based access control).
 
 Module: Risk Classification
-	
-admin	        SCED	SCED	SCED	SCED	SCED	SCED	SCED	SCED
-riskManager	SCED	SCED	SCED	SCED	SCED	SCED	SCED	SCED
-riskAnalyst	SCE	SCE	SCE	SCE	SCE	SCE	SCE	SCE
-riskOwner	S	S	S	S	S	S	S	S
-auditManager	S	S	S	S	S	S	S	S
-auditAnalyst	S	S	S	S	S	S	S	S
-controlResp	---	---	---	---	---	---	---	---
-processOwner	---	---	---	---	---	---	---	---
-informationOwner---	---	---	---	---	---	---	---
-itAdmin	        ---	---	---	---	---	---	---	---
-guest	        S	S	S	S	S	S	S	S
 
+<table style="width:100%">
+  <tr>
+    <th>Firstname</th>
+    <th>Lastname</th>
+    <th>Age</th>
+  </tr>
+  <tr>
+    <td>Jill</td>
+    <td>Smith</td>
+    <td>50</td>
+  </tr>
+  <tr>
+    <td>Eve</td>
+    <td>Jackson</td>
+    <td>94</td>
+  </tr>
+</table>
 
 S - Searchable
 C - Create
