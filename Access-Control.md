@@ -16,9 +16,9 @@ Module: Risk Classification
   <tr><td>auditManager</td><td>S</td></tr>
   <tr><td>auditAnalyst</td><td>S</td></tr>
   <tr><td>guest</td><td>S</td></tr>
-  <tr><td>controlResp</td><td>SCED</td></tr>
-  <tr><td>processOwner</td><td>SCED</td></tr>
-  <tr><td>informationOwner</td><td>SCED</td></tr>
-  <tr><td>itAdmin</td><td>SCED</td></tr>
+  <tr><td>controlResp</td><td></td></tr>
+  <tr><td>processOwner</td><td></td></tr>
+  <tr><td>informationOwner</td><td></td></tr>
+  <tr><td>itAdmin</td><td></td></tr>
 </table>
 
