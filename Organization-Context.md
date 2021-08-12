@@ -4,7 +4,7 @@ One important step before analise IT security and risk factors is understand the
 * Internal security requirements defined by the CEO and board.
 * Organization´s industry (telcom, construction, health)
 * The products and services the organization offer to their clients.
-* Organizational objectives.
+* Organization objectives.
 
 We have to identify this context, so in the next steps, when we analise risk factors and vulnerabilities in the IT system, we can quantify the impact and consequenses to the organizations.
 
