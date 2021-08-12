@@ -11,7 +11,9 @@ We have to identify this context, so in the next steps, when we analise risk fac
 Many times non technical people (CEO, CFO) does not interested in security technical issues but in the impacts and consequences to the bussiness, so these analisys will help us to identify it.
 
 GRCbit module: Organization Context
+
 GRCbit menus:
+
 * Department
 * Objective Type
 * Company
