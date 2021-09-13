@@ -17,6 +17,12 @@ GRCbit is RBAC (role-based access control).
 
 </table>
 
+<script>
+$(document).ready(function() {
+    $('#example').DataTable();
+} );
+</script>
+
 S - Searchable
 C - Create
 E - Editable
