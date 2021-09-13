@@ -1,6 +1,6 @@
 GRCbit authorization is based on RBAC (role-based access control).
 
-<table style="width:100%; font-size: 7px">
+<table style="width:100%">
   <tr><th>Role</th><th>Risk Classification</th><th>Risk Treatment</th><th>Department</th><th>Process Type</th><th>System Type</th><th>Maturity Level</th><th>Process</th><th>Objective Type</th></tr>
 
   <tr><td>admin</td>           <td>SCED</td><td>SCED</td><td>SCED</td><td>SCED</td><td>SCED</td><td>SCED</td><td>SCED</td><td>SCED</td>  </tr>
