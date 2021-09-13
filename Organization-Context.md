@@ -12,7 +12,7 @@ Many times non technical people (CEO, CFO) does not interested in security techn
 
 GRCbit module: Organization Context
 
-GRCbit menus:
+GRCbit menu:
 
 * Department
 * Objective Type
