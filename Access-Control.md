@@ -11,9 +11,9 @@ GRCbit authorization is based on RBAC (role-based access control).
   <tr><td>auditAnalyst</td>    <td>S---</td><td>S---</td><td>S---</td><td>S---</td><td>S---</td><td>S---</td><td>S---</td><td>S---</td><td>S---</td><td>S---</td><td>S---</td><td>S---</td><td>S---</td>  </tr>
   <tr><td>guest</td>           <td>S---</td><td>S---</td><td>S---</td><td>S---</td><td>S---</td><td>S---</td><td>S---</td><td>S---</td><td>S---</td><td>S---</td><td>S---</td><td>S---</td><td>S---</td>  </tr>
   <tr><td>controlResp</td>     <td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td>  </tr>
-  <tr><td>processOwner</td>    <td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>S---</td><td>S---</td><td>S---</td><td>S---</td>  </tr>
-  <tr><td>informationOwner</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>S---</td><td>S---</td><td>S---</td><td>S---</td>  </tr>
-  <tr><td>itAdmin</td>         <td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>S---</td><td>S---</td><td>S---</td><td>S---</td>  </tr>
+  <tr><td>processOwner</td>    <td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td>  </tr>
+  <tr><td>informationOwner</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td>  </tr>
+  <tr><td>itAdmin</td>         <td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td><td>----</td>  </tr>
 
 </table>
 
