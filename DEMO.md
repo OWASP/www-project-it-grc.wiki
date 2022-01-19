@@ -1,3 +1,3 @@
-URL:    https://w2p-grcbit.pythonanywhere.com/grcdev/
-User:   admin@email.com
-Passwd: Password01
+URL:    https://w2p-grcbit.pythonanywhere.com/grcdev/ <br>
+User:   admin@email.com <br>
+Passwd: Password01 <br>
